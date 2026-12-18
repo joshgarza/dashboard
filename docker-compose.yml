@@ -5,8 +5,8 @@ services:
       - ./backend:/app
       - /app/node_modules
       - /mnt/c/Users/josh/OneDrive/Documents/Obsidian/Obsidian Vault:/mnt/c/Users/josh/OneDrive/Documents/Obsidian/Obsidian Vault
-      - /home/josh/coding/claude/research:/home/josh/coding/claude/research
-      - /home/josh/coding/claude/hopper-shared/data:/home/josh/coding/claude/hopper-shared/data
+      - /home/josh/coding/projects/research/worktrees/main:/home/josh/coding/projects/research/worktrees/main
+      - /home/josh/coding/state/hopper/data:/home/josh/coding/state/hopper/data
       - /home/josh/.codex:/home/node/.codex
     env_file:
       - ./backend/.env
