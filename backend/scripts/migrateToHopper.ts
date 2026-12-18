@@ -13,7 +13,7 @@ import { fileURLToPath } from 'url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 
-const DB_PATH = '/home/josh/coding/claude/hopper-shared/data/hopper.db';
+const DB_PATH = '/home/josh/coding/state/hopper/data/hopper.db';
 const PLANS_PATH = path.resolve(__dirname, '../data/weekly-plans');
 const VAULT_PATH = '/mnt/c/Users/josh/OneDrive/Documents/Obsidian/Obsidian Vault';
 

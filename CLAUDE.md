@@ -6,16 +6,8 @@ This file provides guidance to Claude Code when working with code in this reposi
 - Team: `JOS`
 - Project: `dashboard`
 
-## CLI
+## Project layout
 
-All commands via:
-```bash
-node --experimental-strip-types /home/josh/coding/claude/task-runner/main/src/cli.ts <command>
-```
-
-```bash
-<cli> add-ticket "Title" --team JOS --project dashboard [--description "Details"]
-<cli> run JOS-42
-<cli> review <pr-url>
-<cli> standup --project dashboard
-```
+Follow [ADR 0001](/home/josh/coding/projects/platform/worktrees/main/docs/decisions/0001-shared-development-platform.md).
+Dashboard uses `/home/josh/coding/projects/dashboard/worktrees/master`.
+The shared Hopper database is at `/home/josh/coding/state/hopper/data/hopper.db`.

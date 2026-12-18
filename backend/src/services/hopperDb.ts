@@ -1,6 +1,6 @@
 import Database from 'better-sqlite3';
 
-const DB_PATH = '/home/josh/coding/claude/hopper-shared/data/hopper.db';
+const DB_PATH = '/home/josh/coding/state/hopper/data/hopper.db';
 
 let db: Database.Database | null = null;
 

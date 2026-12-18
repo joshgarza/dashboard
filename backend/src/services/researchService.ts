@@ -8,7 +8,7 @@ import { initResearchSchema } from './hopperSchema.js';
 import { streamCodexTurn } from './codexProvider.js';
 import { sessionManager } from './sessionManager.js';
 
-const RESEARCH_PATH = process.env.RESEARCH_PATH || '/home/josh/coding/claude/research';
+const RESEARCH_PATH = process.env.RESEARCH_PATH || '/home/josh/coding/projects/research/worktrees/main';
 const KEY_PATTERN = /^(research|principles)\/[a-zA-Z0-9._-]+\.md$/;
 
 initResearchSchema();

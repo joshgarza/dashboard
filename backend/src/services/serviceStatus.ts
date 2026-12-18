@@ -2,9 +2,9 @@ import fs from 'fs';
 import { readFile } from 'fs/promises';
 import Database from 'better-sqlite3';
 
-const DEFAULT_HERMES_CONFIG_PATH = '/home/josh/coding/claude/hermes-shared/data/hermes.config.json';
-const DEFAULT_HOPPER_DB_PATH = '/home/josh/coding/claude/hopper-shared/data/hopper.db';
-const DEFAULT_LOGGER_DB_PATH = '/home/josh/coding/claude/logger-shared/data/logger.db';
+const DEFAULT_HERMES_CONFIG_PATH = '/home/josh/coding/state/hermes/data/hermes.config.json';
+const DEFAULT_HOPPER_DB_PATH = '/home/josh/coding/state/hopper/data/hopper.db';
+const DEFAULT_LOGGER_DB_PATH = '/home/josh/coding/state/logger/data/logger.db';
 const DASHBOARD_TAILSCALE_HOST = process.env.DASHBOARD_TAILSCALE_HOST ?? '100.73.184.90';
 const PI_TAILSCALE_HOST = process.env.PI_TAILSCALE_HOST ?? '100.76.162.93';
 const DASHBOARD_PUBLIC_URL =
